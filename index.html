@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechHome - Tienda de Tecnología y Electrodomésticos</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-laptop"></i> TechHome
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#productos">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#ofertas">Ofertas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#carritoModal">
+                            <i class="bi bi-cart3"></i> Carrito <span class="badge bg-danger" id="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Carousel -->
+    <section id="inicio" class="hero-section">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="carousel-content">
+                        <div class="container">
+                            <div class="row align-items-center min-vh-100">
+                                <div class="col-lg-6">
+                                    <h1 class="display-4 fw-bold text-white mb-4">
+                                        Tecnología de Vanguardia
+                                    </h1>
+                                    <p class="lead text-white mb-4">
+                                        Descubre los últimos dispositivos tecnológicos y electrodomésticos inteligentes para tu hogar.
+                                    </p>
+                                    <a href="#productos" class="btn btn-primary btn-lg">
+                                        Ver Productos
+                                    </a>
+                                </div>
+                                <div class="col-lg-6">
+                                    <img src="https://images.unsplash.com/photo-1468495244123-6c6c332eeece?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                         class="img-fluid rounded" alt="Tecnología">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-content">
+                        <div class="container">
+                            <div class="row align-items-center min-vh-100">
+                                <div class="col-lg-6">
+                                    <h1 class="display-4 fw-bold text-white mb-4">
+                                        Hogar Inteligente
+                                    </h1>
+                                    <p class="lead text-white mb-4">
+                                        Convierte tu casa en un hogar inteligente con nuestros electrodomésticos de última generación.
+                                    </p>
+                                    <a href="#ofertas" class="btn btn-success btn-lg">
+                                        Ofertas Especiales
+                                    </a>
+                                </div>
+                                <div class="col-lg-6">
+                                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                         class="img-fluid rounded" alt="Hogar Inteligente">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-content">
+                        <div class="container">
+                            <div class="row align-items-center min-vh-100">
+                                <div class="col-lg-6">
+                                    <h1 class="display-4 fw-bold text-white mb-4">
+                                        Envío Gratis
+                                    </h1>
+                                    <p class="lead text-white mb-4">
+                                        Envío gratis en compras superiores a $500. Garantía de 2 años en todos nuestros productos.
+                                    </p>
+                                    <a href="#contacto" class="btn btn-warning btn-lg">
+                                        Contactar
+                                    </a>
+                                </div>
+                                <div class="col-lg-6">
+                                    <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                         class="img-fluid rounded" alt="Envío">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Productos Section -->
+    <section id="productos" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold">Nuestros Productos</h2>
+                    <p class="lead text-muted">Descubre nuestra amplia gama de productos tecnológicos</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <div class="card-img-top-container">
+                            <img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                 class="card-img-top" alt="Laptop">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Laptop Gaming Pro</h5>
+                            <p class="card-text">Potente laptop para gaming con gráficos dedicados y procesador de última generación.</p>
+                                                                <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price">$1,299</span>
+                                        <button class="btn btn-primary btn-sm buy-btn" data-product="Laptop Gaming Pro" data-price="1299">
+                                            <i class="bi bi-cart-plus"></i> Agregar
+                                        </button>
+                                    </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <div class="card-img-top-container">
+                            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=400&q=80" 
+                                 class="card-img-top" alt="Smartphone">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Smartphone Ultra</h5>
+                            <p class="card-text">Teléfono inteligente con cámara profesional y batería de larga duración.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">$899</span>
+                                <button class="btn btn-primary btn-sm buy-btn" data-product="Smartphone Ultra" data-price="899">
+                                    <i class="bi bi-cart-plus"></i> Agregar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <div class="card-img-top-container">
+                            <img src="https://http2.mlstatic.com/D_NQ_NP_812361-MCO32592873971_102019-O.webp" 
+                                 class="card-img-top" alt="Smart TV">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Smart TV 4K</h5>
+                            <p class="card-text">Televisor inteligente con resolución 4K y acceso a streaming en alta calidad.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">$699</span>
+                                <button class="btn btn-primary btn-sm buy-btn" data-product="Smart TV 4K" data-price="699">
+                                    <i class="bi bi-cart-plus"></i> Agregar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <div class="card-img-top-container">
+                            <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBw8QEBUPEA8PDw8PDxAPDw8PDw8PDw8PFRUWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFxAPFS0dHR0tLS0rKy0wNyw3KzAvLS03LSstLTctLS0tKy0yLS0vLS0rKzcuKy0rLSstLy0rKzM1Lv/AABEIAMIBAwMBIgACEQEDEQH/xAAcAAABBQEBAQAAAAAAAAAAAAACAAMEBQYBBwj/xABVEAABAwEDBQsHBAwMBwAAAAABAAIDEQQSIQUGMXGxBxMiIyRBUXJzgcEyYXWRobK0FDNS0RU0NVNUgoSSk5TC0hYlQkNiY3SDorPD8ERVZaPT4eL/xAAZAQEBAQEBAQAAAAAAAAAAAAAAAQIDBAX/xAAoEQEBAAICAgEDAgcAAAAAAAAAAQIRAyESMQQTQfBRYSJScYGRsdH/2gAMAwEAAhEDEQA/APY5jiminp9KZKKErhXShKDhQIihKASgKIoCgEoCicgJVAuKBxXXFNuKDjim3FdcU24oOEoHFJxTbiqOOOPcfBASuOOPcfBA5yDpKbJSJTbigRKAlcc5NucqOucmg7BIuTYOCBy8hJQ3kJcgIlNOcuOcmy5VHSU25yTnJtxQcc5aXNd3Eu7Q7GrLOctJms7iXdqfdagvbySaquqI1No0pkp60eUmCsNEUJXShKAShK6SgKDhQEoiU24qgSUBK64pmWUDSgTim3FNvtI86Yfa/wCiVQ+4ptxUKW3u5mjvKgWjKcvNdHd/7TQt3OTbnLLWrK1o5pKamt+pUFty3ag8M399Hh1aEA8GhFCNCo9Dc7HuPggcV5baMoWg6Z5j/ev+tV8s7zpe863OPioj1ySZo0uA1kBRpcoQt0yxDXI0eK8kcgog9Tky1ZRptEP6RqjPzhsY/wCIj7qnYF5mVwpsekx5xWRzg0TCpNBVr2ipNAKkU0kKeHYLyV4q13nb4hekZHlPyeKuPEx46a8EYqqsqoS5CChJVCcUBKRKElEcJTbiiJQEoG3labNT5l3an3WrNTNLcHAtPQQQfatLmp8y7tT7rUouqJI0lEaa0+V6kwSnbUeF6kwVhoiUJKRQlAiU2SulBVBwlA5y64ptxVHHFQrWdCkucodqOhIGSmXp1A8LSIcrVBtDVZSBQp2qiktbFmspDjo+rLsC100N43RSpNFkZJBPJHLGJDHfMF4x0rLIWtYBU6CTSuhSiHaFDer7OXJD7JKInua5xjZJVtaC9XD2LOSS+b2qBEoSmnTeZMvtJ6B7UEgrihOtTugeooDa3+b1IJ7tDtXiF6HkY8mh7GP3QvPHaHavEL0DIx5NF2TNgVixZNOC4ShBwQkqjpchLkDnIC5AT3KE63GOaN4rg8jAgHFrhpIPT0J6R+Cqbc/hM7Rm1GcrqdPVLFlLf5Y45GsdHI2l1zQ7hb2JB5tFeZVFomNmlkZG1gaJXkNu0GnDR5qIcivAfC7oNmd+czeDtKLOlt20v/pBjv8ACPEFTj92VcvUv6mznE4Yb2Pzj9SSz0kpqkumoxt7Pazwu4KOSnbaeF3BRyVwdHSUJKEuQkoOkpuqRcm73iqOuKbc5Jzk05yDjnKJanYhPucoVqdiFYFVccVwFIn/AHVENPUWYKW9R5VYK4t4Y1rK5uN5NH6Ss3xMa1zxwhrWWzaHJo/SVm+JjSiw3UBy0f2eL9pYMWWV9d7ikkoSDvcb30PRgFvt1Act/J4f2lf7i9rbFZJ7z2tDrefKriN5irSnPoUqyW3Um3kRyLbTosVsOqyWg7GpDNfKTtGT7afyWYbWr6amy1D/ACZmc9bzZTq0BAzKrXYtmjIFAeKl0+xYueMm7ZG7w8k7uF/w+ahmVlY6MnWvviLdqh5XzXyhZY9+tNkmgiLgy/IGgXzWjdNeYr6jblFo8p4PRdje3aV57u4WpkmSxdJwtkFaimlsizjz8eV1jlLf6s3DKd2PH3aHavELeZGPJouyZsCwTtDur4hbrIx5NF2bdi7RIsmnBC4rjDgheVQLnJsuScUFURyV2CpsqOpdPQ9h9qtZzgqLLT+AfMQhW7sUt3e3D8EDu+GeU+IVxnoKSsdzOiHscfrCzljfhZa6HstUJ73B/iVe53yXrNZ5elhB1lrCNhWcOs6TvixrLvGOnYkonyhJdmHt9uPD7gopcn8onh9wUQuXndBFyAuQlyAuQGXJou8Vxzk1eVBOcm3OXHOTTnIE5yg21+I71Je5VuUX4t7/AAVgkRv1JwlRYHp8u/2VUJxTL0457fpD1hNucDoNdSCJIMVls2RySP0nZviYlqpNKzWbLeRx+lLN8TElE3dPHLf7iHYU7udfaUv9vk/yYUO6cOWnsYthUjcys9+xzY0pb381f5mFcuXKY4W16PiZTHmxt/OmxOSRvO+X3V3nfaUbTRW6mMmeS7W3YU6bHIW036QtApdo4tA6KXqUTdW2dpLi5wc4eSypFAeg+deHlynNj9Pi7yvp77njx8eflyb3f367S44LwJrQA0GkklYXddH8WHzWyzbJVpZMoxfRlNP6JPePUsluo2lsmS3UDhS1WbysDolXTj+Hy45YZ5YWa3vuf9fNvNjfLGZb36/NPNTodq8QtvkU8mi7NuxYh2h2rxC2mRncmj7Nuxe+OcWkejvXSxMxPoO9Hvq0C3iq6LHVMm0lA62OREl2SS7+VTuqo1pzQEraGcivRH/9Jp9ul5nEalBtFrtBOE0o1PcAg1MORg1kLN9cfk8jpAboF68ACD5sParS2xCaBtndUNY68HNPC0EUxwpQ+xebvnn555v0j/rWqyRZC6BjnOmcXDpJqs+rsk619kgZsQfSm/Ob+6knDkk/Rf3k12pK+S+L0fKZ4f4oUIuUrK+En4o8VALlzBFyAuQlyAlUEXJq9tKTnJq8gJzk05yTnJpzlRxzlU5Wko5mp3grFzlR5cfR7NTtoSCqtMh3x2J8o85RRuUa0Hhu1lU9sy86KUx3IzRzWiszWvJcAa3SMBjpWkauJysrCa11BZ7J1qL21cA0h10gPa8aAdI1q+yW7ytQQSJPr2LPZrjkMfpWy/FRLRSeB2LP5rDkEfpWy/FRKUTt0wctPYxbFK3LXAWOcn8Pf/kxJjdKHLT2MWxHuaTXLHNhWtvk56fzMS48/Fly8dwx91rDOYXyrWRztZfDIWB0tC94Dg55DboceDpoomVOFE2mPCxqKc3nT9ajCFpGPn9iiZQt3AHAHldJ6Fy+Nwc05seTOyzDcur+2mfkc/HOLKTfev8AatbAKG80VJ5w314a1nd0YUyZJ/abLT/uLRyTu6IP0j1l90C0l+TJQQ0XbRZKXa/1vSV9Xl5cbhZHg4eTG5yME7Q7V4hbHIx5PH1G7FjjoPV8QtfkY8nj6gXlj6EWDTguOK404LhWhwoHIiU24oBcmXhOkppyIZcFvc33N+TxCorcwwPSedYRy3mQqfJojVzqM8gXMcTh/sqVYmugfX5ynmug0SUpsIIrcpXmIFQkoq+y2eM/FHiq0uU/LruMHUG0qsJWIgiUBcuFybc5UO2oUawjAuDieetCEza8A0jCsbXHnqTXpTlqPAj6r9oTNsdwWdg3xQMh9RVA4oYzghcVRxxWezifxkfVdtCvXuWZzmfxkfVdtCsGLyzlOds8gbIQ0PwF1mGA8yvc0GZLlj3/ACjFv0l8se8tlcKDyahuAwos1ltvHPPS7wCvc1w0Wdt7yTaHX6CpLaivsqiHs97TY2SsGSXthgETjK2J5F6aumhOPBA0KRucWuWR82+SPfSNhF9xcBwj0oM6bPYwx8sUl4nFjTFM2p720Ctsy7M1jahoBdEyvnQX8vgdios1R/F8fpay/FRK+l59R2KizT+58fpay/FRJRY7pA5Y7sotia3PftSb0hL/AJUKkbow5Y7sotinbkFna+y2m9GJKW91ATSnFR1I9QW8MvGy1nObml1JbpDGBeYLpo261rXN1UGCpMpmjAT9PwW9jybCdNna3RThA19S5NkizOFHQMI6CKq+fHJZjNb7cOXhzzx1a8sinuNlaXFwlcHCpwZS7zUNdBpiALxKoM9HA5Nmp+EWTbIvY5shWP8ABofzV5/uwWGGLJjt6jZHW0wVuilaF31lc7l058fxs8c8csrvTyg6Dq8QtbkZ3J4+oFkjoOrxC1WRjyePqBI90WDDgkSgacFwlUdJQErjnIC5UdcU04rpKZkeiDPdoW9zfDm2eIUpVlauNNOjCiwEJaSL1buNSBU6Ohb3IloidCxoc2U3Wgh1N8rz1qemtFjLLtYt2HDyklVmSRvBYQWjQXE16aFdXP6l/krX92ry984OoNpVYXKyzhPGDsxtKqC5bnpkRcgcVwuTbnKiRa3cCPU/aEzbDwWdg3a5HajxcWqT3gmLaeCzsG7XKBiN3BCFzkETuCFxzlQLystnU/jI+o7aFpHuWVzsdxkfUdtCFZrKjKyOPnGwK7zViaYYr5usNqdeJ0BgcATtVXaW1drpsC0GTLLdstnFMZGSzHU5/B9isRIz9tFl3kRQyxOutfTe5GPJcRgKA4cwUzNQcAdk3wUD7BQyOvOjBJ0nEE+pXeSobhLQKAMoB5gQqJ8ug6jsVFml9z4/Stl+KiV5LoOo7FR5pfc+P0rZfiolKLbdDHLHdnHsT+5bc+QWvfJDE37IeW2tfm4qBNboI5W7s49izGbOexydHNZzZI7S2W0umN+QsoaNbSl018mqd66Wa3/F6e4XWVwe/wAptMJCL3Ma6KexPurTTXz6F5E/dlf/AMti/WT/AONNHdqeMPsawDmpaiP9NZ0j1a0Fea7s1fsYamvKYNpVXLuzk6cnj9ar/prM557oAyhZTZhZN4rIyS/voeODXCl0IM6dB6viFp8jniGdULMHQdXiFpsjniGdVaixOacELnJVQEqgSUBcuuKbLkHXOUOWTFSHFQpHYoJ9ijLjQtkIuk8Wy+7Rhh0LQvm5Ey62QPbQxvuNLXipF2oNRWtadICzmTJpA2W5oMLw7gh3Bwwx0eYjEK8sVvlMEMbWYMFeE1pvOvGnq2rzcuc8ctrFnC6a6OUysw8mgdd81arifiwAqcaY48/OurUxbbTOJ3GN7MbSqkuVpnNhI3sxtKpS5dJ6cxFyAlCXIHOVEy1u4uLVL7wUa2u4EfYN2uTlrdxUX977wUe3HgR9gPecoI8TuCEL3JuN3BCFzlR1xWUzudxkfUdtC0zispneeMj6jtqogzN4Jdz3Kj81b605PuOZCB9r2aCLvANVh7JM0llRUNdGXNOhwaQS2vNUAjvWz+zxllkl3po31wcAZDwQGhoHk46PakRLgs6IMo78U7QgZbnfe2/pT+4u745zqlobQEYOvVNR5h0KhyQ4HUdio80fufF6VsvxUSun6D1TsVJmj9z4vStm+KiUou8/hyt3Zx7F5dLM5j33SBUvaagHAk1GK9Tz7+2ndnHsXmlrsMoc4gChc4jEaCT9av2FQ9xoRzGhPco73ml3Clb2jGtKKbLZXjSPaFEkgd0e0LIiyPN27hStdGNdaYkkJaGYUBJ0Y1PSVJfA7o9oTDrO/wCifYgsToPV8QtHkc8QzqrOHQdXiFocjniGalYsTqoHFdqmyVoC4pu8jcUxVQcleENiY9zrzIxLvbm3mubeZUmgDhzgkJid3CVtm7xTnuIvXn2Z9Bgbu/VI9SlojxZQbZ77XAlzm0oB/KxFScKUw6dCuc33uFnY9rtDLrQ5ofjjzHDnWRy3JWR3mLh6iQtjkBlLNEPosDnea9wgNdCuX05N6+7USXWR5NS2pPPVdVqy1UFACfUkvBv5H5HXwx/VrM6zxrfPHX/EVQucrnO53Gs7P9orPly+lPTgcL02XIHOTbnKifbHcTCe195R8oO4EXYD3nKPLKXNDSatbW6OYV0puWUvoHGoYA1ugUaObDSgGI8ELrihrRA4qhOcsnneeMj6jtq1DnLNZ1wh114ewPa0hsbjdLxUVoeZBW2Ry0NgeshBNMP5hx6skZ2FWllyrI3TZLUerHf2JKjbQPUtjlkYs5Q3yrJbm/k7lJbnfZx5UdpZ1oHBXY05OB1HYqbNH7Qj9KWb4qJRP4bWDQZHtND5UbxzKvzczosUVljhkmuyNt8E7hceQImzxvc6oFMGtJUo3OfP207s4/dWMtgVvnXndk+a0F8VpY9pYwBwbIBUDzhZyfLFldomZ6yPBWehDtIVfKFLmtsJ0SsP4wUKSdnM9v5wWQy5Cuukb9IesIbw6R60COg6vEK/yQeIZqVAdB6viFeZJPEs1KxYmuKbLk7GAdKMRNK0IjymKFWElnZ0n1oPkTTzu9Y+pTcNKmU8JWtghmo4tDCXiC5R4OG+YXgdGBCl2LN6KXEySDUW/UriPILRdpPMAylKOoaA9IWbYuqwGcULmO4RFXgv4JrSr3ih8/B9q3mT7XCYm3HsILQRRw6OcdKYt+aTJnBz55HECnC4ZpUmlSfOVIGbzAAA5oAFBxdfFTcWSpDJGkAhwoR9IJKL/B3+sZ+hZ9aSjXbeZ5u41nZeJWcc5X+ebuMZ2ZHtWac5XH05iLkDnoXOTZK0DqhvadfgEJcgB06/AIHKoHOQucgc5FJzll87Tw4+q7aFo3OWZzrPDj6rtoRKrICrixPVHEVaWR6I01lkVjDO76Th3lUdlkwVjDItCzZIXYEkg1BBqQRqWfzbjYbDHVrT/GdmGLQcPlUVRqVxA/EKnzYPI4x/1OzfFRLNGkzwsULLS5rIIGi4w0EMQFSMTSiydps0WneYDrgh/dWxz2PKndnH7qydoVgpbRZ4hogs/wCrwfuqungi+8w90bRsVvaQqyYKCA+zxfeY+6+Njk0bND95Z+dN++pL00VA2bNCASImggYEOkNMQNBcelXuSvmWalSu0HV4hXWSvmWalYsSi6iZe9dlKaJWkCcToqpUENmLQXzPjdjUCzl7R0YgqKNK6pVT22ay81tprs042J5tli5soxjW21M/ZVWAiAU0q2FmPNlKDvntDdoTjbNN/JyhZz+WEbVTgIg0JoXXye1fhkH66z60lTXB0LqaNvXM+cHxdm4/4llXOWq3QngyxU+9u2rIkqY+kdJQkoSUJKoKqbvadfgFwuQA6dfgEUZKBzlwlCSgRKzedXlR9V20LQkrOZ0nhR9V20JUqojKn2ZyrmKZA5RF9ZZFYwvVLZXqxhetQW9nfiNaq82DyWP0nZviYlNsj+ENars2TyaP0lZ/iY0o1ueh5U7s4/dWWnWlz0PKndnH7qzU6QVloVbOFaWhVs6lEGQJop6RMlQC7Qer4hXGSzxLdSp3eSdXiFb5L+ZbqViw9IU0UcqbJWkIaUSAIgoowiCAIwgIIghCIFFEkuJKj1fP75yLqO2rKOSSXPH0gCgKSS0oSmzz6/AJJIhIXJJIBKzuc/lM6rtoXEkop2qRCkkoizsqsYUklqCxsXlt6wUHNn7Xj9JWf4iNJJKNTnp9tO7OP3Vm5l1JIK60KtmSSUohyJkriSgF2h3V8QrbJfzLdSSSsWHZE0V1JaQIRBJJRRtRJJICCIJJICSSSRX/2Q==" 
+                                 class="card-img-top" alt="Refrigerador">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Refrigerador Smart</h5>
+                            <p class="card-text">Refrigerador inteligente con control de temperatura y inventario automático.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">$1,199</span>
+                                <button class="btn btn-primary btn-sm buy-btn" data-product="Refrigerador Smart" data-price="1199">
+                                    <i class="bi bi-cart-plus"></i> Agregar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ofertas Section -->
+    <section id="ofertas" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold">Ofertas Especiales</h2>
+                    <p class="lead text-muted">Aprovecha nuestros descuentos por tiempo limitado</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card offer-card">
+                        <div class="row g-0">
+                            <div class="col-md-4">
+                                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     class="img-fluid rounded-start h-100 object-fit-cover" alt="Auriculares">
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h5 class="card-title">Auriculares Wireless</h5>
+                                    <p class="card-text">Auriculares bluetooth con cancelación de ruido activa.</p>
+                                    <div class="d-flex align-items-center">
+                                        <span class="price-old me-3">$199</span>
+                                        <span class="price-new me-3">$149</span>
+                                        <span class="badge bg-danger">-25%</span>
+                                    </div>
+                                    <button class="btn btn-success mt-2 buy-now-btn" data-product="Auriculares Wireless" data-price="149">
+                                        <i class="bi bi-cart-plus"></i> Comprar Ahora
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card offer-card">
+                        <div class="row g-0">
+                            <div class="col-md-4">
+                                <img src="https://media.istockphoto.com/id/1133692668/es/foto/nueva-tableta-apple-computers-ipad-pro.jpg?s=612x612&w=0&k=20&c=i_quYZTAcwqgfLousRw-lCRq89DaOwP3DJUbOywm21A=" 
+                                     class="img-fluid rounded-start h-100 object-fit-cover" alt="Tablet">
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h5 class="card-title">Tablet Pro 10"</h5>
+                                    <p class="card-text">Tablet de alta gama perfecta para trabajo y entretenimiento.</p>
+                                    <div class="d-flex align-items-center">
+                                        <span class="price-old me-3">$599</span>
+                                        <span class="price-new me-3">$449</span>
+                                        <span class="badge bg-danger">-25%</span>
+                                    </div>
+                                    <button class="btn btn-success mt-2 buy-now-btn" data-product="Tablet Pro 10" data-price="449">
+                                        <i class="bi bi-cart-plus"></i> Comprar Ahora
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold">Contáctanos</h2>
+                    <p class="lead text-muted">Estamos aquí para ayudarte</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="contact-info">
+                        <h4>Información de Contacto</h4>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-geo-alt-fill text-primary me-3"></i>
+                            <span>Agustin codazzi cesar (calle 8 cra 21)</span>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-telephone-fill text-primary me-3"></i>
+                            <span>+57 315 824 8432</span>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-envelope-fill text-primary me-3"></i>
+                            <span>brayanyt0905@gmail.com.com</span>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-clock-fill text-primary me-3"></i>
+                            <span>Lun - Vie: 7:00 AM - 6:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <form class="contact-form">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Correo electrónico" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="tel" class="form-control" placeholder="Teléfono">
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="4" placeholder="Mensaje" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="bi bi-send"></i> Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5><i class="bi bi-laptop"></i> TechHome</h5>
+                    <p class="mb-0">Tu tienda de confianza para tecnología y electrodomésticos.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-3">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0">&copy; 2024 TechHome. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Compra Exitosa -->
+    <div class="modal fade" id="compraExitosaModal" tabindex="-1" aria-labelledby="compraExitosaLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header bg-success text-white">
+            <h5 class="modal-title" id="compraExitosaLabel">¡Compra realizada con éxito!</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p>Gracias por tu compra. Pronto recibirás un correo con los detalles de tu pedido.</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-success" data-bs-dismiss="modal">Aceptar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Carrito de Compras -->
+    <div class="modal fade" id="carritoModal" tabindex="-1" aria-labelledby="carritoModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header bg-primary text-white">
+            <h5 class="modal-title" id="carritoModalLabel">Carrito de Compras</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <div id="carrito-vacio" class="text-center text-muted">Tu carrito está vacío.</div>
+            <div id="carrito-contenido" style="display:none;">
+              <table class="table align-middle">
+                <thead>
+                  <tr>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                    <th>Cantidad</th>
+                    <th>Subtotal</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody id="carrito-items">
+                  <!-- Productos del carrito -->
+                </tbody>
+              </table>
+              <div class="d-flex justify-content-end">
+                <h5>Total: $<span id="carrito-total">0</span></h5>
+              </div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="button" class="btn btn-success" id="realizar-compra-btn" style="display:none;">Realizar compra</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Carrito de compras
+      let carrito = [];
+
+      function actualizarCarritoUI() {
+        const carritoVacio = document.getElementById('carrito-vacio');
+        const carritoContenido = document.getElementById('carrito-contenido');
+        const carritoItems = document.getElementById('carrito-items');
+        const carritoTotal = document.getElementById('carrito-total');
+        const cartCount = document.getElementById('cart-count');
+        const realizarCompraBtn = document.getElementById('realizar-compra-btn');
+
+        if (carrito.length === 0) {
+          carritoVacio.style.display = '';
+          carritoContenido.style.display = 'none';
+          realizarCompraBtn.style.display = 'none';
+          cartCount.textContent = '0';
+        } else {
+          carritoVacio.style.display = 'none';
+          carritoContenido.style.display = '';
+          realizarCompraBtn.style.display = '';
+          cartCount.textContent = carrito.reduce((acc, item) => acc + item.cantidad, 0);
+
+          carritoItems.innerHTML = '';
+          let total = 0;
+          carrito.forEach((item, idx) => {
+            const subtotal = item.precio * item.cantidad;
+            total += subtotal;
+            const tr = document.createElement('tr');
+            tr.innerHTML = `
+              <td>${item.nombre}</td>
+              <td>$${item.precio}</td>
+              <td>
+                <button class="btn btn-sm btn-outline-secondary me-1" onclick="cambiarCantidad(${idx}, -1)">-</button>
+                ${item.cantidad}
+                <button class="btn btn-sm btn-outline-secondary ms-1" onclick="cambiarCantidad(${idx}, 1)">+</button>
+              </td>
+              <td>$${subtotal}</td>
+              <td><button class="btn btn-sm btn-danger" onclick="eliminarDelCarrito(${idx})"><i class="bi bi-trash"></i></button></td>
+            `;
+            carritoItems.appendChild(tr);
+          });
+          carritoTotal.textContent = total;
+        }
+      }
+
+      function agregarAlCarrito(nombre, precio) {
+        const idx = carrito.findIndex(item => item.nombre === nombre);
+        if (idx > -1) {
+          carrito[idx].cantidad += 1;
+        } else {
+          carrito.push({ nombre, precio, cantidad: 1 });
+        }
+        actualizarCarritoUI();
+      }
+
+      function eliminarDelCarrito(idx) {
+        carrito.splice(idx, 1);
+        actualizarCarritoUI();
+      }
+
+      function cambiarCantidad(idx, delta) {
+        carrito[idx].cantidad += delta;
+        if (carrito[idx].cantidad <= 0) {
+          eliminarDelCarrito(idx);
+        } else {
+          actualizarCarritoUI();
+        }
+      }
+
+      document.addEventListener('DOMContentLoaded', function() {
+        // Botones de productos (Agregar al carrito)
+        var buyButtons = document.querySelectorAll('.buy-btn');
+        buyButtons.forEach(function(btn) {
+          btn.addEventListener('click', function(e) {
+            e.preventDefault();
+            const nombre = btn.getAttribute('data-product');
+            const precio = parseInt(btn.getAttribute('data-price'));
+            agregarAlCarrito(nombre, precio);
+          });
+        });
+
+        // Botones de ofertas (Compra directa)
+        var buyNowButtons = document.querySelectorAll('.buy-now-btn');
+        buyNowButtons.forEach(function(btn) {
+          btn.addEventListener('click', function(e) {
+            e.preventDefault();
+            var compraModal = new bootstrap.Modal(document.getElementById('compraExitosaModal'));
+            compraModal.show();
+          });
+        });
+
+        // Botón de realizar compra
+        document.getElementById('realizar-compra-btn').addEventListener('click', function() {
+          // Vaciar carrito y mostrar modal de éxito
+          carrito = [];
+          actualizarCarritoUI();
+          var compraModal = new bootstrap.Modal(document.getElementById('compraExitosaModal'));
+          compraModal.show();
+          var carritoModal = bootstrap.Modal.getInstance(document.getElementById('carritoModal'));
+          carritoModal.hide();
+        });
+
+        // Inicializar UI
+        actualizarCarritoUI();
+      });
+    </script>
+</body>
+</html> 
